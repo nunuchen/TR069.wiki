@@ -12,6 +12,6 @@ Study for TR069 stack
 
 
 針對
-TR-069 Amendment 6, CPE WAN Management Protocol, Broadband Forum, April 2018.
-TR-098 Amendment 2 Corrigendum 1, Internet Gateway Device Data Model for TR-069, Broadband Forum, December 2014.
-TR-181 Issue 2 Amendment 13, Device Data Model, Broadband Forum, September 2019.
+* TR-069 Amendment 6, CPE WAN Management Protocol, Broadband Forum, April 2018.
+* TR-098 Amendment 2 Corrigendum 1, Internet Gateway Device Data Model for TR-069, Broadband Forum, December 2014.
+* TR-181 Issue 2 Amendment 13, Device Data Model, Broadband Forum, September 2019.
